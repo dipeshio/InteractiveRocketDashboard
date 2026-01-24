@@ -1,16 +1,27 @@
-# 🚀 rocket-mission-dashboard
+# rocket-mission-dashboard
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+JavaFX mission control dashboard for simulating rocket launches, tracking telemetry, and visualizing flight paths.
 
-A Java-based mission control dashboard that simulates rocket launches with real-time sensor visualization and flight trajectory tracking.
+## Structure
+- src/ – application code
+- design/ – CRC cards, UML, use cases
+- javafx-sdk-24.0.1/ – bundled JavaFX runtime
+- build.gradle / gradlew – Gradle build
 
-## Setup
-
+## Run
 ```bash
-./gradlew build
 ./gradlew run
 ```
 
-## License
+## Build
+```bash
+./gradlew build
+```
+Artifacts go to build/libs/.
 
-MIT © 2026 dipeshio
+## Requirements
+- Java 17+
+- Gradle wrapper (included)
+
+## License
+MIT
